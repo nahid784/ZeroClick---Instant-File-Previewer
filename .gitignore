@@ -1,0 +1,22 @@
+# Python / virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build artifacts (upload dist/ZeroClick.exe via GitHub Releases!)
+build/
+dist/
+*.spec
+
+# Private signing keys / certificates (never commit!)
+*.pfx
+*.p12
+*.key
+
+# IDE / OS junk
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.log
