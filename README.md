@@ -1,2 +1,3 @@
-# ZeroClick
-ZeroClick — Instant hover file & folder previewer for Windows. Hover over any file or folder to preview videos, audio, images, PDFs, Office docs, code, archives, and more without clicking.
+**ZeroClick v1.0.0**
+
+ZeroClick is a fast, lightweight Windows utility that lets you preview almost any file or folder just by hovering your cursor over it — no clicking or opening extra apps required.
